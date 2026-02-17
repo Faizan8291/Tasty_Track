@@ -1,0 +1,14 @@
+# Frontend
+tasty-tracks-frontend/node_modules/
+*/node_modules/
+
+# Backend
+tasty-tracks-backend/target/
+
+# General
+node_modules/
+target/
+*.log
+.idea/
+.vscode/
+*.iml
